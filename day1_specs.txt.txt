@@ -1,0 +1,96 @@
+============================================================
+                 PC HARDWARE PASSPORT
+              DAY 1 - HARDWARE REPORT
+============================================================
+
+LAPTOP MODEL: ASUS VivoBook M1603QA
+OPERATING SYSTEM: Windows 11 Home Single Language
+
+------------------------------------------------------------
+1. CPU - PROCESSOR INFORMATION
+------------------------------------------------------------
+
+COMMAND:
+Get-CimInstance Win32_Processor
+
+OUTPUT:
+
+Name                      : AMD Ryzen 5 5600H with Radeon Graphics
+Manufacturer              : AuthenticAMD
+NumberOfCores             : 6
+NumberOfLogicalProcessors : 12
+MaxClockSpeed             : 3301
+
+
+------------------------------------------------------------
+2. RAM - MEMORY INFORMATION
+------------------------------------------------------------
+
+COMMAND:
+Get-CimInstance Win32_PhysicalMemory
+
+OUTPUT:
+
+Manufacturer : Samsung
+Capacity     : 8589934592 bytes (8 GB)
+Speed        : 3200 MHz
+PartNumber   : M471A1G44BB0-CWE
+
+
+------------------------------------------------------------
+3. STORAGE - SSD INFORMATION
+------------------------------------------------------------
+
+COMMAND:
+Get-PhysicalDisk
+
+OUTPUT:
+
+FriendlyName : INTEL SSDPEKNU512GZ
+MediaType    : SSD
+BusType      : NVMe
+HealthStatus : Healthy
+Size         : 476.94 GB
+
+
+------------------------------------------------------------
+4. GPU - GRAPHICS INFORMATION
+------------------------------------------------------------
+
+COMMAND:
+Get-CimInstance Win32_VideoController
+
+OUTPUT:
+
+Name          : AMD Radeon(TM) Graphics
+DriverVersion : 31.0.21916.1002
+AdapterRAM    : 536870912 bytes
+
+
+------------------------------------------------------------
+5. MOTHERBOARD INFORMATION
+------------------------------------------------------------
+
+COMMAND:
+Get-CimInstance Win32_BaseBoard
+
+OUTPUT:
+
+Manufacturer : ASUSTeK COMPUTER INC.
+Product      : M1603QA
+Version      : 1.0
+
+
+============================================================
+                 FINAL HARDWARE SUMMARY
+============================================================
+
+Processor     : AMD Ryzen 5 5600H
+CPU Cores     : 6
+RAM           : 8 GB Samsung DDR4
+RAM Speed     : 3200 MHz
+SSD           : Intel NVMe 476.94 GB
+GPU           : AMD Radeon(TM) Graphics
+Motherboard   : ASUSTeK M1603QA
+Laptop        : ASUS VivoBook M1603QA
+OS            : Windows 11 64-bit

@@ -1,0 +1,7 @@
+component,make_model,key_spec,user_replaceable
+motherboard,ASUSTeK M1603QA,ASUS laptop motherboard,no
+CPU,AMD Ryzen 5 5600H,"6 cores, 12 threads",no
+RAM,Samsung M471A1G44BB0-CWE,8GB DDR4 3200MHz SO-DIMM,yes
+storage,Intel SSDPEKNU512GZ,512GB NVMe SSD,yes
+GPU,AMD Radeon(TM) Graphics,Integrated graphics,no
+power source,ASUS A19-090P2A,"90W, 19V, 4.74A",yes
