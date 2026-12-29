@@ -1,0 +1,57 @@
+1. USB CONTROLLER
+-----------------
+Device Name       : AMD USB 3.10 eXtensible Host Controller (Microsoft)
+Vendor ID         : 1022
+Device ID         : 1639
+Bus Served        : USB (Universal Serial Bus)
+Interface         : USB 3.1
+Instances         : 2
+Function          : Connects USB devices such as keyboards, mice, pen drives and other USB peripherals.
+
+2. NVMe STORAGE CONTROLLER
+--------------------------
+Device Name       : Standard NVM Express Controller (Intel)
+Vendor ID         : 8086
+Device ID         : F1AA
+Bus Served        : PCI Express (PCIe)
+Storage Interface : NVMe
+Function          : Manages communication between the NVMe SSD and the system.
+
+3. WIRELESS LAN CONTROLLER
+--------------------------
+Device Name       : MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+Vendor ID         : 14C3
+Device ID         : 7961
+Bus Served        : PCI Express (PCIe)
+Wireless Standard : Wi-Fi 6 (IEEE 802.11ax)
+Function          : Provides wireless network and internet connectivity.
+
+4. AUDIO CONTROLLER
+-------------------
+Device Name       : High Definition Audio Controller (AMD)
+Vendor ID         : 1022
+Device ID         : 15E3
+Audio Codec       : Realtek Audio
+Codec Vendor ID   : 10EC
+Codec Device ID   : 0256
+Bus Served        : HD Audio (High Definition Audio)
+Function          : Manages audio communication for speakers, headphones and microphone.
+
+5. DISPLAY AUDIO CONTROLLER
+---------------------------
+Device Name       : AMD High Definition Audio Device
+Vendor ID         : 1002
+Device ID         : 1637
+Audio Codec       : AMD Display Audio
+Codec Vendor ID   : 1002
+Codec Device ID   : AA01
+Bus Served        : HD Audio
+Function          : Provides audio output through HDMI and DisplayPort connections.
+
+6. SMBUS CONTROLLER
+-------------------
+Device Name       : AMD SMBus
+Vendor ID         : 1022
+Device ID         : 790B
+Bus Served        : SMBus (System Management Bus)
+Function          : Supports communication with system monitoring and low-speed motherboard devices.

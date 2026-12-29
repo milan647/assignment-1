@@ -1,0 +1,57 @@
+Fictional Business Name:
+Shreeji Kirana Stores
+
+Business Type:
+Three-Branch Kirana Chain
+
+PC Role:
+Main Billing PC
+
+====================================
+1. RAM MODULE DETAILS
+====================================
+
+Manufacturer        : Samsung
+Capacity            : 8 GB
+DDR Generation      : DDR4
+Rated Speed         : 3200 MHz
+Configured Speed    : 3200 MHz
+Slot Label          : DIMM 0
+Bank Label          : P0 CHANNEL A
+Part Number         : M471A1G44BB0-CWE
+Form Factor         : 12
+Data Width          : 64-bit
+Total Width         : 64-bit
+Configured Voltage  : 1200 mV
+SMBIOS Memory Type  : 26 (DDR4)
+
+====================================
+2. RAM SLOT UTILIZATION
+====================================
+
+Total RAM Slots     : 3
+RAM Slots Used      : 1
+Free RAM Slots      : 2
+Slot Utilization    : 1 out of 3
+
+====================================
+3. SYSTEM SUMMARY
+====================================
+
+Total Installed RAM : 8 GB
+RAM Manufacturer    : Samsung
+RAM Technology      : DDR4
+RAM Speed           : 3200 MHz
+Installed Modules   : 1
+
+====================================
+4. SOFTWARE VERIFICATION
+====================================
+
+Operating System    : Windows
+Command Used        : Get-CimInstance
+                      Win32_PhysicalMemory
+
+SMBIOSMemoryType    : 26
+DDR Generation      : DDR4
+

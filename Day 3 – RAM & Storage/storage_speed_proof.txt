@@ -1,0 +1,15 @@
+@"
+STORAGE SPEED PROOF
+
+Drive Model: INTEL SSDPEKNU512GZ
+Drive Type: NVMe SSD
+Test File Size: 1 GB (1024 MB)
+
+Time Taken: 0.9833808 seconds
+Copy Speed: 1041.31 MB/s
+
+Formula:
+Copy Speed = 1024 / Time Taken
+
+Calculation:
+1024 / 0.9833808 = 1041.31 MB/s

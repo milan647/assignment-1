@@ -1,0 +1,35 @@
+SURAT WEAVE DESIGN STUDIO
+Business Type: Textile Design Studio
+PC Role: Main Design Workstation
+
+====================================
+1. GPU DETAILS
+====================================
+
+GPU Name           : AMD Radeon(TM) Graphics
+GPU Type           : Integrated
+Dedicated Memory   : 495 MB
+Shared Memory      : 3790 MB
+Total Display Memory: 4286 MB
+
+====================================
+2. DRIVER DETAILS
+====================================
+
+Driver Version     : 31.0.21916.1002
+Driver Date        : 15 July 2024
+
+====================================
+3. DISPLAY DETAILS
+====================================
+
+Screen Resolution  : 1920 x 1200
+Refresh Rate        : 60 Hz
+
+====================================
+4. GPU SUMMARY
+====================================
+
+Number of GPUs     : 1
+Integrated GPU     : AMD Radeon(TM) Graphics
+Dedicated GPU      : Not Detected

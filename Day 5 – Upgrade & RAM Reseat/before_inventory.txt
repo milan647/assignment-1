@@ -1,0 +1,83 @@
+
+System: ASUS VivoBook M1603QA
+Operating System: Windows 11
+Shell: Windows PowerShell 5.1
+
+==================================================
+1. RAM MODULES
+==================================================
+
+Command:
+Get-CimInstance Win32_PhysicalMemory
+
+Output:
+
+Caption              : Physical Memory
+Description          : Physical Memory
+Name                 : Physical Memory
+Manufacturer         : Samsung
+PartNumber           : M471A1G44BB0-CWE
+SerialNumber         : 00000000
+Capacity             : 8589934592
+DataWidth            : 64
+Speed                : 3200
+ConfiguredClockSpeed : 3200
+ConfiguredVoltage    : 1200
+DeviceLocator        : DIMM 0
+BankLabel            : P0 CHANNEL A
+SMBIOSMemoryType     : 26
+
+==================================================
+2. STORAGE DRIVES
+==================================================
+
+Command:
+Get-PhysicalDisk
+
+Output:
+
+Number            : 0
+FriendlyName      : INTEL SSDPEKNU512GZ
+SerialNumber      : 0000_0000_0100_0000_E4D2_5CF9_1965_5501.
+MediaType         : SSD
+CanPool           : False
+OperationalStatus : OK
+HealthStatus      : Healthy
+
+==================================================
+3. CPU NAME
+==================================================
+
+Command:
+Get-CimInstance Win32_Processor
+
+Output:
+
+DeviceID      : CPU0
+Name          : AMD Ryzen 5 5600H with Radeon Graphics
+Caption       : AMD64 Family 25 Model 80 Stepping 0
+MaxClockSpeed : 3301
+SocketDesignation : FP6
+
+==================================================
+4. GPU NAME
+==================================================
+
+Command:
+Get-CimInstance Win32_VideoController
+
+Output:
+
+Caption                     : AMD Radeon(TM) Graphics
+Description                 : AMD Radeon(TM) Graphics
+Name                        : AMD Radeon(TM) Graphics
+Status                      : OK
+DeviceID                    : VideoController1
+VideoProcessor              : AMD Radeon Graphics Processor (0x1638)
+AdapterCompatibility        : Advanced Micro Devices, Inc.
+AdapterRAM                  : 536870912
+CurrentHorizontalResolution : 1920
+CurrentVerticalResolution   : 1200
+CurrentRefreshRate          : 60
+DriverVersion               : 31.0.21916.1002
+DriverDate                  : 7/15/2024

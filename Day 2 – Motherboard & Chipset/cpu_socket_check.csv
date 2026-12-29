@@ -1,0 +1,4 @@
+cpu_model,socket,cores,threads,base_clock,fits_your_board
+AMD Ryzen 5 5600H,FP6,6,12,3.3 GHz,yes
+AMD Ryzen 7 5800H,FP6,8,16,3.2 GHz,no
+AMD Ryzen 5 5600X,AM4,6,12,3.7 GHz,no

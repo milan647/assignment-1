@@ -1,0 +1,48 @@
+CPU SUSTAINED SPEED TEST
+
+CPU Model: AMD Ryzen 5 5600H
+Logical Processors: 12
+Test Duration: 5 Minutes
+
+================================
+CPU SPEED READINGS
+================================
+
+Minute 1:
+Time: 62 Seconds
+CPU Performance: 95.25%
+Estimated Speed: 3144 MHz
+
+Minute 2:
+Time: 124 Seconds
+CPU Performance: 94.34%
+Estimated Speed: 3114 MHz
+
+Minute 3:
+Time: 185 Seconds
+CPU Performance: 93.77%
+Estimated Speed: 3095 MHz
+
+Minute 4:
+Time: 246 Seconds
+CPU Performance: 92.30%
+Estimated Speed: 3047 MHz
+
+Minute 5:
+Time: 307 Seconds
+CPU Performance: 92.05%
+Estimated Speed: 3038 MHz
+
+================================
+TEST CONCLUSION
+================================
+
+Initial Estimated Speed: 3144 MHz
+Final Estimated Speed: 3038 MHz
+Speed Reduction: 106 MHz
+
+CPU maintained relatively stable performance
+during the 5-minute full-load test.
+
+Thermal throttling status: Not confirmed
+because CPU temperature was not measured.

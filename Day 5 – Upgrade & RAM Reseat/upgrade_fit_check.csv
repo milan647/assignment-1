@@ -1,0 +1,5 @@
+item,fits,evidence_file
+16 GB DDR5 RAM stick,yes,day3_ram_report.txt
+Extra NVMe M.2 SSD,yes,day3_storage_report.txt; chipset_devices.txt
+CPU,no,cpu_sustained_speed.txt
+PCIe graphics card,no,chipset_devices.txt

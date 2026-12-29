@@ -1,0 +1,7 @@
+DAY 3 - STORAGE REPORT
+
+Drive Model    : INTEL SSDPEKNU512GZ
+Capacity       : 512 GB
+Drive Type     : SSD
+Interface      : NVMe
+Health Status  : Healthy
