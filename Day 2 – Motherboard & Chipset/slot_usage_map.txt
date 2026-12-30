@@ -1,0 +1,124 @@
+SLOT USAGE MAP
+========================================
+Laptop Model: ASUS VivoBook M1603QA
+Motherboard: ASUSTeK M1603QA
+
+========================================
+1. RAM SLOTS
+========================================
+
+Total RAM Slots: 2
+
+RAM Slot 1: USED
+RAM Slot 2: FREE
+
+Installed RAM:
+Capacity: 8 GB
+Type: DDR4
+Speed: 3200 MT/s
+Manufacturer: Samsung
+Part Number: M471A1G44BB0-CWE
+
+Evidence:
+1. PowerShell:
+   Get-CimInstance Win32_PhysicalMemoryArray |
+   Select-Object MemoryDevices, MaxCapacity
+
+   Output: MemoryDevices = 2
+
+2. PowerShell:
+   Get-CimInstance Win32_PhysicalMemory |
+   Select-Object DeviceLocator, Capacity, Manufacturer, PartNumber
+
+   Output: DIMM 0, Samsung, 8 GB
+
+3. Task Manager:
+   Performance > Memory
+   Output: Slots used: 1 of 2
+
+========================================
+2. M.2 SLOTS
+========================================
+
+Total M.2 Slots: 1
+
+M.2 Slot 1: USED
+
+Installed SSD:
+Model: INTEL SSDPEKNU512GZ
+Type: NVMe SSD
+Capacity: 512 GB
+Interface: PCIe 3.0 x4
+Form Factor: M.2 2280
+
+Evidence:
+1. PowerShell:
+   Get-PhysicalDisk |
+   Format-Table FriendlyName, MediaType, BusType, Size
+
+   Output:
+   INTEL SSDPEKNU512GZ
+   MediaType: SSD
+   BusType: NVMe
+
+2. Task Manager:
+   Performance > Disk 0
+   Output: SSD (NVMe)
+
+3. ASUS M1603QA Repair Manual:
+   Mainboard Connector Placement
+   SSD connector identified.
+
+   Step 2: Remove the SSD
+   Shows the installed SSD and its mounting position.
+
+========================================
+3. SATA PORTS
+========================================
+
+SATA Port Availability: UNKNOWN
+
+Evidence:
+1. PowerShell:
+   Get-CimInstance Win32_DiskDrive |
+   Select-Object Model, InterfaceType, MediaType
+
+   Output:
+   INTEL SSDPEKNU512GZ
+   InterfaceType: SCSI
+
+2. PowerShell:
+   Get-PhysicalDisk
+
+   Output:
+   BusType: NVMe
+
+3. ASUS M1603QA Repair Manual:
+   Mainboard Connector Placement diagram does not
+   identify a dedicated SATA port.
+
+Note:
+The available evidence cannot confirm the
+number or availability of physical SATA ports.
+
+========================================
+4. PCIe SLOTS
+========================================
+
+Physical PCIe Expansion Slot: UNKNOWN
+
+Evidence:
+PowerShell:
+Get-PnpDevice -PresentOnly |
+Where-Object {$_.InstanceId -match '^PCI'} |
+Select-Object Class, FriendlyName, InstanceId
+
+Detected PCIe devices:
+1. AMD Radeon(TM) Graphics
+2. MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+3. Standard NVM Express Controller
+4. PCI Express Root Ports
+
+ASUS M1603QA Repair Manual:
+Mainboard Connector Placement diagram does not
+identify a conventional PCIe expansion slot.

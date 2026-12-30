@@ -4,9 +4,9 @@ DAY 2 - MOTHERBOARD BOARD CARD
 
 2. Motherboard Model: M1603QA
 
-3. Form Factor:
+3. Form Factor:  Proprietary Laptop Form Factor
 
-4. Chipset Name:
+4. Chipset Name:AMD Integrated SoC Platform
 
 5. BIOS / UEFI Version: M1603QA.308
 
